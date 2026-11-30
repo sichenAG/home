@@ -5,15 +5,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Teaching</title>
+
+<!-- Source Serif 4：粗体数字支持等宽表格数字，避免卷号跳动 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
 body {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   font-size: 0.98rem;
   line-height:1.65;
   background:#ffffff;
   color:#222;
-  font-variant-numeric: tabular-nums;  /* ← 新增这一行 */
+  font-variant-numeric: tabular-nums lining-nums;
 }
 .top-header{
   width:100%;
@@ -25,7 +31,7 @@ body {
   max-width:1200px;
   margin:0 auto;
   display:flex;
-  justify-content:center; /* ✅ 外层：让内部整块导航居中 */
+  justify-content:center;
   align-items:center;
 }
 .nav-full{
@@ -37,6 +43,7 @@ body {
   font-size:22px;
   color:#222;
   font-weight:normal;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 .brand-name a{
   color:#222;
@@ -51,6 +58,7 @@ body {
   color:#222;
   text-decoration:none;
   font-size:22px;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 .top-nav a.active{
   text-decoration:underline;
@@ -66,6 +74,7 @@ body {
   color:#185b8c;
   font-weight:normal;
   text-align:center;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 .container {
   max-width:1200px;
@@ -82,6 +91,7 @@ a:hover{
 }
 h3{
   margin:24px 0 10px 0;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 }
 ul {
   padding-left:22px;
@@ -129,6 +139,7 @@ ul li {
   .container{padding:0 22px;}
 }
 </style>
+
 <!-- MathJax 国内CDN -->
 <script src="https://cdn.bootcdn.net/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js"></script>
 <script>
@@ -142,21 +153,22 @@ window.MathJax = {
 <body>
 <div class="top-header">
   <div class="header-wrap">
-    <!-- 新增外层包裹容器，把名字+导航打包成一个整体 -->
-      <div class="top-nav">
-        <a href="index.html">Home</a>
-        <a href="research.html" class="active">Research</a>
-        <a href="travel.html">Travel</a>
-        <a href="talks.html">Talks</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="seminar.html">Seminar</a>
-        <a href="links.html">Links</a>
-        <a href="visitors.html">Visitors</a>
-        <a href="chinese.html">Chinese</a>
-      </div>
+    <div class="top-nav">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="travel.html">Travel</a>
+      <a href="talks.html">Talks</a>
+      <a href="teaching.html" class="active">Teaching</a>
+      <a href="seminar.html">Seminar</a>
+      <a href="links.html">Links</a>
+      <a href="visitors.html">Visitors</a>
+      <a href="chinese.html">Chinese</a>
     </div>
   </div>
 </div>
+</body>
+</html>
+
 <h1 class="page-title">Teaching</h1>
 
 <div class="container">
